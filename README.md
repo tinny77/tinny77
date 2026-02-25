@@ -1,83 +1,102 @@
-<h2 align="left">Front-end and WordPress Developer | CSS Specialist | UX-Oriented</h2>
-
-###
+<h2 align="left">Filippo Tinnirello | Freelance WordPress Developer</h2>
 
 <p align="left">
-🌐 Senior Front-end Developer: Proven expertise in crafting responsive and visually appealing websites using cutting-edge technologies.<br/>
-🖌️ WordPress Maestro: Mid-level proficiency in WordPress development, transforming ideas into functional and aesthetically pleasing websites.<br/>
-📚 Lifelong Learner: Committed to continuous learning and growth, I'm dedicated to mastering React and staying updated on industry trends.<br/>
+Senior Frontend & WordPress Developer with 20+ years in web development.<br/>
+Specialized in <strong>design-to-code WordPress development</strong> for web agencies.<br/>
+Based in Verona, Italy. Working 100% remotely.
+</p>
 
-<strong>Seeking Remote Opportunities</strong>:<br/>
-👨‍💻 Actively exploring new opportunities for a 100% full remote role as a Front-end or WordPress Developer.<br/>
-🌍 Location-Independent: Ready to contribute my expertise from Verona to any corner of the globe.  <br/>
-  </p>
+---
 
+<h3 align="left">What I Do</h3>
 
-###
-###
+<p align="left">
+I collaborate with digital agencies as a <strong>white-label WordPress technical partner</strong>.<br/>
+My focus is frontend implementation and structured WordPress builds based on provided design files.
+</p>
 
-<h2 align="left">I code with</h2>
+<ul>
+<li>Design to WordPress (Figma, XD, PSD)</li>
+<li>Custom WordPress themes</li>
+<li>Custom Gutenberg blocks & FSE support</li>
+<li>ACF-driven dynamic architectures</li>
+<li>Elementor / GreenShift / Kadence structured builds</li>
+<li>Frontend refactoring & performance optimization</li>
+<li>Technical support on structured agency projects</li>
+</ul>
 
-###
-<div>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="HTML5 logo"  /> <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="JavaScript logo"  /><img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="40" alt="PHP logo"  /><img width="12" />
-  <img src="https://www.iconsdb.com/icons/preview/white/wordpress-6-xxl.png" height="40" alt="WordPress logo" /><img width="12" />
-    <!--img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="TypeScript logo"  /-->
-    <img src="https://cdn.simpleicons.org/react/61DAFB" height="40" alt="React logo"  /> 
-</div>
+---
 
-###
+<h3 align="left">How I Work</h3>
 
-<h2 align="left">I style with</h2>
+<p align="left">
+I work best in structured environments where:
+</p>
 
-###
-<div>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="CSS3 logo"  /><img width="12" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sass/sass-original.svg" height="40" alt="SCSS logo"  /><img width="12" />
-  <img src="https://cdn.simpleicons.org/tailwindcss/06B6D4" height="40" alt="Tailwind CSS logo"  /><img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="40" alt="Bootstrap logo"  /><img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/photoshop/photoshop-plain.svg" height="40" alt="Photoshop logo"  /><img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/xd/xd-plain.svg" height="40" alt="Adobe XD logo"  /><img width="12" /><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="40" alt="figma logo"  />
-</div>
+<ul>
+<li>Design is already defined</li>
+<li>Project management is handled by the agency</li>
+<li>Backend integrations are managed separately when complex</li>
+<li>Clear separation between frontend and backend responsibilities exists</li>
+</ul>
 
-###
+<p align="left">
+My role: clean UI implementation, scalable theme architecture, maintainable code, and performance-focused builds.
+</p>
 
-<h2 align="left">I manage data with</h2>
+---
 
-###
-<div>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original-wordmark.svg"  height="40" alt="mySQL" /><img width="12" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" height="40" alt="SQLite" />
-          
-</div>
+<h3 align="left">Tech Stack</h3>
 
-###
+<strong>Core</strong><br/>
+HTML5 · CSS3 · SCSS · JavaScript · PHP · WordPress
 
-<h2 align="left">Other tools I use</h2>
+<strong>WordPress Focus</strong><br/>
+Custom Themes · ACF · Gutenberg · FSE · Elementor · GreenShift · Kadence
 
-###
-<div align="left">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="Git logo"  /><img width="12" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gulp/gulp-plain.svg" height="40" alt="Gulp logo"  /><img width="12" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/webpack/webpack-original.svg" height="40" alt="Webpack logo"  /><img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/npm/npm-original-wordmark.svg" height="40" alt="npm logo"  /><img width="12" />
- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="40" alt="Docker logo"  />
-</div>
+<strong>Workflow</strong><br/>
+Git · Staging environments · Structured deployment · Agency collaboration
 
-###
+---
 
-<h2 align="left">Let's keep in touch!</h2>
+<h3 align="left">Positioning</h3>
 
-###
-<div align="left">
-  <a href="https://www.linkedin.com/in/tinnirello/" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="LinkedIn"  />
-  </a>
-</div>
+<p align="left">
+I do not build “theme + plugin marketplace stacks”.<br/>
+I build structured, long-term WordPress solutions.
+</p>
 
-###
+<p align="left">
+I do not act as sole technical owner of large backend-heavy systems.<br/>
+I specialize in frontend and design-to-code implementation within structured teams.
+</p>
 
-Ciao! 👋🏻
+---
+
+<h3 align="left">Collaboration</h3>
+
+<p align="left">
+Available for:
+</p>
+
+<ul>
+<li>Agency partnerships</li>
+<li>White-label WordPress development</li>
+<li>Overflow project support</li>
+<li>Medium to long-term collaborations</li>
+</ul>
+
+<p align="left">
+Rate: €45/hour<br/>
+Remote only.
+</p>
+
+---
+
+<h3 align="left">Contact</h3>
+
+<p align="left">
+Website: https://www.filippotinnirello.it<br/>
+LinkedIn: https://www.linkedin.com/in/tinnirello/<br/>
+Email: filippo@tinnirello.dev
+</p>
