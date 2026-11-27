@@ -1,8 +1,9 @@
+```html
 <h2 align="left">Filippo Tinnirello | Freelance WordPress Developer</h2>
 
 <p align="left">
-Senior Frontend & WordPress Developer with 20+ years in web development.<br/>
-Specialized in <strong>design-to-code WordPress development</strong> for web agencies.<br/>
+Senior Frontend & WordPress Developer with 20+ years of experience in web development.<br/>
+Specialized in <strong>design-to-code WordPress development</strong>, custom themes and structured frontend solutions for digital agencies.<br/>
 Based in Verona, Italy. Working 100% remotely.
 </p>
 
@@ -11,18 +12,17 @@ Based in Verona, Italy. Working 100% remotely.
 <h3 align="left">What I Do</h3>
 
 <p align="left">
-I collaborate with digital agencies as a <strong>white-label WordPress technical partner</strong>.<br/>
-My focus is frontend implementation and structured WordPress builds based on provided design files.
+I work as a <strong>white-label WordPress development partner</strong> for digital agencies, turning design concepts into production-ready websites through clean code, thoughtful architecture and attention to detail.
 </p>
 
 <ul>
-<li>Design to WordPress (Figma, XD, PSD)</li>
-<li>Custom WordPress themes</li>
-<li>Custom Gutenberg blocks & FSE support</li>
-<li>ACF-driven dynamic architectures</li>
-<li>Elementor / GreenShift / Kadence structured builds</li>
-<li>Frontend refactoring & performance optimization</li>
-<li>Technical support on structured agency projects</li>
+<li>Figma, XD & PSD to pixel-accurate WordPress</li>
+<li>Custom WordPress theme development</li>
+<li>Custom Gutenberg blocks & Full Site Editing (FSE)</li>
+<li>Dynamic websites using ACF, CPTs and structured content</li>
+<li>Elementor, GreenShift, Kadence and other block-based solutions</li>
+<li>Frontend development, refactoring and performance optimization</li>
+<li>Custom WordPress plugin and widget development</li>
 </ul>
 
 ---
@@ -30,65 +30,57 @@ My focus is frontend implementation and structured WordPress builds based on pro
 <h3 align="left">How I Work</h3>
 
 <p align="left">
-I work best in structured environments where:
+I integrate into existing agency workflows, providing reliable frontend development without adding unnecessary complexity.
 </p>
 
 <ul>
-<li>Design is already defined</li>
-<li>Project management is handled by the agency</li>
-<li>Backend integrations are managed separately when complex</li>
-<li>Clear separation between frontend and backend responsibilities exists</li>
+<li>Design-driven development with attention to pixel accuracy</li>
+<li>Clean, maintainable and scalable code</li>
+<li>Structured WordPress architecture</li>
+<li>Clear separation between frontend and backend responsibilities</li>
+<li>Git-based workflows and staging environments</li>
+<li>Direct collaboration with designers and development teams</li>
 </ul>
 
 <p align="left">
-My role: clean UI implementation, scalable theme architecture, maintainable code, and performance-focused builds.
+My goal is simple: deliver solid WordPress implementations that are easy to maintain, extend and hand over.
 </p>
 
 ---
 
 <h3 align="left">Tech Stack</h3>
 
-<strong>Core</strong><br/>
-HTML5 · CSS3 · SCSS · JavaScript · PHP · WordPress
+<strong>Frontend</strong><br/>
+HTML5 · CSS3 · SCSS · JavaScript · jQuery · Bootstrap · Tailwind CSS
 
-<strong>WordPress Focus</strong><br/>
-Custom Themes · ACF · Gutenberg · FSE · Elementor · GreenShift · Kadence
+<strong>WordPress</strong><br/>
+PHP · Custom Themes · Gutenberg · FSE · ACF · CPTs · REST API · Custom Plugins
 
-<strong>Workflow</strong><br/>
-Git · Staging environments · Structured deployment · Agency collaboration
+<strong>Builders & Frameworks</strong><br/>
+Elementor · GreenShift · Kadence · Bricks · GenerateBlocks
 
----
-
-<h3 align="left">Positioning</h3>
-
-<p align="left">
-I do not build “theme + plugin marketplace stacks”.<br/>
-I build structured, long-term WordPress solutions.
-</p>
-
-<p align="left">
-I do not act as sole technical owner of large backend-heavy systems.<br/>
-I specialize in frontend and design-to-code implementation within structured teams.
-</p>
+<strong>Workflow & Tools</strong><br/>
+Git · GitHub · NPM · Vite · Webpack · Figma · Adobe XD
 
 ---
 
 <h3 align="left">Collaboration</h3>
 
 <p align="left">
-Available for:
+Available for remote collaborations with digital agencies:
 </p>
 
 <ul>
-<li>Agency partnerships</li>
 <li>White-label WordPress development</li>
-<li>Overflow project support</li>
-<li>Medium to long-term collaborations</li>
+<li>Design-to-code projects</li>
+<li>Custom theme and Gutenberg development</li>
+<li>Frontend project support and agency overflow</li>
 </ul>
 
 <p align="left">
-Rate: €45/hour<br/>
-Remote only.
+<strong>Rate:</strong> €45/hour<br/>
+<strong>Location:</strong> Verona, Italy<br/>
+<strong>Work mode:</strong> Remote only
 </p>
 
 ---
@@ -96,7 +88,8 @@ Remote only.
 <h3 align="left">Contact</h3>
 
 <p align="left">
-Website: https://www.filippotinnirello.it<br/>
-LinkedIn: https://www.linkedin.com/in/tinnirello/<br/>
-Email: filippo@tinnirello.dev
+Website: <a href="https://www.filippotinnirello.it">filippotinnirello.it</a><br/>
+LinkedIn: <a href="https://www.linkedin.com/in/tinnirello/">linkedin.com/in/tinnirello</a><br/>
+Email: <a href="mailto:filippo@tinnirello.dev">filippo@tinnirello.dev</a>
 </p>
+```
