@@ -1,95 +1,73 @@
-```html
-<h2 align="left">Filippo Tinnirello | Freelance WordPress Developer</h2>
+## Filippo Tinnirello | Freelance WordPress Developer
 
-<p align="left">
-Senior Frontend & WordPress Developer with 20+ years of experience in web development.<br/>
-Specialized in <strong>design-to-code WordPress development</strong>, custom themes and structured frontend solutions for digital agencies.<br/>
+Senior Frontend & WordPress Developer with 20+ years of experience in web development.  
+Specialized in **design-to-code WordPress development**, custom themes and structured frontend solutions for digital agencies.  
 Based in Verona, Italy. Working 100% remotely.
-</p>
 
 ---
 
-<h3 align="left">What I Do</h3>
+### What I Do
 
-<p align="left">
-I work as a <strong>white-label WordPress development partner</strong> for digital agencies, turning design concepts into production-ready websites through clean code, thoughtful architecture and attention to detail.
-</p>
+I work as a **white-label WordPress development partner** for digital agencies, turning design concepts into production-ready websites through clean code, thoughtful architecture and attention to detail.
 
-<ul>
-<li>Figma, XD & PSD to pixel-accurate WordPress</li>
-<li>Custom WordPress theme development</li>
-<li>Custom Gutenberg blocks & Full Site Editing (FSE)</li>
-<li>Dynamic websites using ACF, CPTs and structured content</li>
-<li>Elementor, GreenShift, Kadence and other block-based solutions</li>
-<li>Frontend development, refactoring and performance optimization</li>
-<li>Custom WordPress plugin and widget development</li>
-</ul>
+- Figma, XD & PSD to pixel-accurate WordPress
+- Custom WordPress theme development
+- Custom Gutenberg blocks & Full Site Editing (FSE)
+- Dynamic websites using ACF, CPTs and structured content
+- Elementor, GreenShift, Kadence and other block-based solutions
+- Frontend development, refactoring and performance optimization
+- Custom WordPress plugin and widget development
 
 ---
 
-<h3 align="left">How I Work</h3>
+### How I Work
 
-<p align="left">
 I integrate into existing agency workflows, providing reliable frontend development without adding unnecessary complexity.
-</p>
 
-<ul>
-<li>Design-driven development with attention to pixel accuracy</li>
-<li>Clean, maintainable and scalable code</li>
-<li>Structured WordPress architecture</li>
-<li>Clear separation between frontend and backend responsibilities</li>
-<li>Git-based workflows and staging environments</li>
-<li>Direct collaboration with designers and development teams</li>
-</ul>
+- Design-driven development with attention to pixel accuracy
+- Clean, maintainable and scalable code
+- Structured WordPress architecture
+- Clear separation between frontend and backend responsibilities
+- Git-based workflows and staging environments
+- Direct collaboration with designers and development teams
 
-<p align="left">
 My goal is simple: deliver solid WordPress implementations that are easy to maintain, extend and hand over.
-</p>
 
 ---
 
-<h3 align="left">Tech Stack</h3>
+### Tech Stack
 
-<strong>Frontend</strong><br/>
+**Frontend**  
 HTML5 · CSS3 · SCSS · JavaScript · jQuery · Bootstrap · Tailwind CSS
 
-<strong>WordPress</strong><br/>
+**WordPress**  
 PHP · Custom Themes · Gutenberg · FSE · ACF · CPTs · REST API · Custom Plugins
 
-<strong>Builders & Frameworks</strong><br/>
+**Builders & Frameworks**  
 Elementor · GreenShift · Kadence · Bricks · GenerateBlocks
 
-<strong>Workflow & Tools</strong><br/>
+**Workflow & Tools**  
 Git · GitHub · NPM · Vite · Webpack · Figma · Adobe XD
 
 ---
 
-<h3 align="left">Collaboration</h3>
+### Collaboration
 
-<p align="left">
 Available for remote collaborations with digital agencies:
-</p>
 
-<ul>
-<li>White-label WordPress development</li>
-<li>Design-to-code projects</li>
-<li>Custom theme and Gutenberg development</li>
-<li>Frontend project support and agency overflow</li>
-</ul>
+- White-label WordPress development
+- Design-to-code projects
+- Custom theme and Gutenberg development
+- Frontend project support and agency overflow
 
-<p align="left">
-<strong>Rate:</strong> €45/hour<br/>
-<strong>Location:</strong> Verona, Italy<br/>
-<strong>Work mode:</strong> Remote only
-</p>
+**Rate:** €45/hour  
+**Location:** Verona, Italy  
+**Work mode:** Remote only
 
 ---
 
-<h3 align="left">Contact</h3>
+### Contact
 
-<p align="left">
-Website: <a href="https://www.filippotinnirello.it">filippotinnirello.it</a><br/>
-LinkedIn: <a href="https://www.linkedin.com/in/tinnirello/">linkedin.com/in/tinnirello</a><br/>
-Email: <a href="mailto:filippo@tinnirello.dev">filippo@tinnirello.dev</a>
-</p>
-```
+- Website: [filippotinnirello.it](https://www.filippotinnirello.it)
+- LinkedIn: [linkedin.com/in/tinnirello](https://www.linkedin.com/in/tinnirello/)
+- Email: [filippo@tinnirello.dev](mailto:filippo@tinnirello.dev)
