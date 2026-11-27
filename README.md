@@ -60,7 +60,7 @@ Available for remote collaborations with digital agencies:
 - Custom theme and Gutenberg development
 - Frontend project support and agency overflow
 
-**Rate:** €45/hour  
+**Rate:** €35/hour  
 **Location:** Verona, Italy  
 **Work mode:** Remote only
 
